@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Portal Keamanan Data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <div class="logo-icon">PK</div>
+      <div class="logo-text">
+        <h2>Portal Keamanan Data</h2>
+        <p>Index — Daftar File & Folder</p>
+      </div>
+    </div>
+
+    <div class="search-area">
+      <input type="text" placeholder="Cari file atau folder..." id="searchInput">
+      <button class="btn-view">Grid / List</button>
+      <button id="toggleTheme" class="btn-theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="folder-container">
+      <a href="broken-access-control-main/" class="folder-card">
+        <div class="folder-icon">📁</div>
+        <h3>broken-access-control-main</h3>
+        <p>Folder</p>
+        <span class="date">2025-11-04 13:00</span>
+      </a>
+
+      <a href="sqlinjection/" class="folder-card">
+        <div class="folder-icon">📁</div>
+        <h3>sqlinjection</h3>
+        <p>Folder</p>
+        <span class="date">2025-11-04 13:49</span>
+      </a>
+
+      <a href="upload-vul/" class="folder-card">
+        <div class="folder-icon">📁</div>
+        <h3>upload-vul</h3>
+        <p>Folder</p>
+        <span class="date">2025-10-14 09:21</span>
+      </a>
+
+      <a href="xss/" class="folder-card">
+        <div class="folder-icon">📁</div>
+        <h3>xss</h3>
+        <p>Folder</p>
+        <span class="date">2025-11-04 13:49</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>🧠 Localhost | Apache Demo Portal | © 2025</p>
+  </footer>
+
+  <script>
+    // Toggle Dark / Light Mode
+    const toggleBtn = document.getElementById('toggleTheme');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      toggleBtn.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    });
+  </script>
+
+</body>
+</html>
